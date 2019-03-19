@@ -1,4 +1,3 @@
-### `ChannelsTaskQueuer<C>`
 This class maintains separate task queues per individual channels and appends tasks to them.
 A channel can be of any type `C`.
 
