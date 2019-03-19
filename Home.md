@@ -1,1 +1,1 @@
-This .NET Standard 2.0 library contains utlilties built on Task Parallel Library.
+This .NET Standard 2.0 library contains utlilties built on Task Parallel Library. The library has no dependencies.
